@@ -5,3 +5,4 @@
 - 2024-07-18: add pinata upload helper
 - 2024-07-19: add pinata upload helper
 - 2024-07-19: add security notes
+- 2024-07-22: add .env.example

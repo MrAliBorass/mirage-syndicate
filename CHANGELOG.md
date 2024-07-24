@@ -9,3 +9,4 @@
 - 2024-07-22: document deployment steps
 - 2024-07-24: document deployment steps
 - 2024-07-24: fix nonce handling in mint
+- 2024-07-24: add security notes

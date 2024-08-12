@@ -11,3 +11,4 @@
 - 2024-07-24: fix nonce handling in mint
 - 2024-07-24: add security notes
 - 2024-08-12: fix nonce handling in mint
+- 2024-08-12: refactor contract for gas efficiency
